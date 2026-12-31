@@ -1,0 +1,14 @@
+FREE CLOUD APK BUILD (NO ANDROID STUDIO REQUIRED)
+
+This project now includes a GitHub Actions workflow.
+
+1. Sign in to GitHub (a GitHub account is required).
+2. Create a new repository. For a private repository, GitHub Actions minutes may depend on your plan; public repositories have free standard runner usage subject to GitHub limits.
+3. Upload the CONTENTS of this project folder to the repository root (so settings.gradle and app/ are at the root; keep the .github folder too).
+4. Open the repository's Actions tab.
+5. Select "Build Cozy Loops APK" and click "Run workflow". Alternatively, pushing to the main branch starts the workflow automatically.
+6. Wait for the run to finish successfully.
+7. Open the completed run, scroll to Artifacts, and download "Cozy-Loops-debug-APK".
+8. Extract the downloaded artifact ZIP. It contains app-debug.apk.
+
+This is a DEBUG-signed APK intended for testing, not a Play Store release. Android may show an install warning for apps installed outside the Play Store. Only install builds from your own repository after reviewing the source. Keep business records backed up; this app stores data locally on the device.
